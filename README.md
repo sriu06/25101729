@@ -37,3 +37,5 @@ VR 환경에서 실제 오락실 농구 게임을 체험하는 듯한 몰입감�
 
 플레이 영상
 https://drive.google.com/file/d/1BfmrAy27_z31O49-qbhxo3eqM3x1yGMj/view?usp=sharing
+
+![게임 스크린샷](스크린샷 2026-12-10 104542.png)
